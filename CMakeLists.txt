@@ -3,6 +3,7 @@ project(buildtool)
 
 find_package(argparse CONFIG REQUIRED)
 find_package(nlohmann_json CONFIG REQUIRED)
+find_package(libgit2 CONFIG REQUIRED)
 
 set(CMAKE_CXX_STANDARD 20)
 
@@ -24,4 +25,4 @@ add_executable(buildtool main.cpp
         MinimalConfigurationGenerator.h
         )
 
-target_link_libraries(buildtool PRIVATE argparse::argparse nlohmann_json::nlohmann_json)
+target_link_libraries(buildtool PRIVATE argparse::argparse nlohmann_json::nlohmann_json libgit2::libgit2package)
