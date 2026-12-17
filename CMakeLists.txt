@@ -23,6 +23,8 @@ add_executable(buildtool main.cpp
         ProjectResolver.h
         MinimalConfigurationGenerator.cpp
         MinimalConfigurationGenerator.h
+        Git.cpp
+        Git.h
         )
 
 target_link_libraries(buildtool PRIVATE argparse::argparse nlohmann_json::nlohmann_json libgit2::libgit2package)
